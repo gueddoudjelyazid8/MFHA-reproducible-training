@@ -1,0 +1,40 @@
+{
+  "experiment_name": "mfha_synthetic_reference",
+  "output_dir": "runs/mfha_synthetic_reference",
+  "seeds": {
+    "master_seed": 20260417,
+    "dataset_seed": 20260418,
+    "init_seed": 20260419,
+    "training_seed": 20260420,
+    "evaluation_seed": 20260421
+  },
+  "data": {
+    "num_samples": 900,
+    "train_fraction": 0.7,
+    "val_fraction": 0.15,
+    "seq_len": 10,
+    "vocab_size": 24,
+    "image_regions": 4,
+    "region_dim": 6,
+    "num_classes": 3,
+    "text_signal_strength": 1.4,
+    "image_signal_strength": 1.1,
+    "noise_scale": 0.35
+  },
+  "model": {
+    "embedding_dim": 8,
+    "hidden_dim_per_direction": 8,
+    "attention_dim": 16,
+    "image_projection_dim": 16
+  },
+  "training": {
+    "epochs": 18,
+    "batch_size": 24,
+    "learning_rate": 0.015,
+    "weight_decay": 0.0001,
+    "gradient_clip_norm": 5.0,
+    "early_stopping_patience": 6,
+    "shuffle_each_epoch": true
+  }
+}
+

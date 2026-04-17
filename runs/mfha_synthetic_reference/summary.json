@@ -1,0 +1,19 @@
+{
+  "attention_entropy": {
+    "fusion": 0.6687767293615516,
+    "image": 0.7855092114251234,
+    "text": 2.1361439832783122
+  },
+  "best_val_loss": 0.016650154636938863,
+  "epochs_ran": 17,
+  "final_test_accuracy": 0.9861111111111112,
+  "final_test_loss": 0.02773892699374572,
+  "final_train_loss": 0.012465394082160733,
+  "final_val_loss": 0.06034257878199172,
+  "loss_monotonicity_fraction": 0.6875,
+  "smoothed_val_loss_tail": [
+    0.062050340363379315,
+    0.04174826343810378,
+    0.049322331820976055
+  ]
+}

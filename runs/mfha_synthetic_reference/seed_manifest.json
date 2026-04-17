@@ -1,0 +1,12 @@
+{
+  "dataset_seed": 20260418,
+  "evaluation_seed": 20260421,
+  "init_seed": 20260419,
+  "master_seed": 20260417,
+  "notes": [
+    "Dataset generation, parameter initialization, and minibatch order use distinct RNG streams.",
+    "The evaluation path is deterministic because there is no stochastic layer in inference.",
+    "Re-running with the same config and bundled NumPy runtime should reproduce metrics bit-for-bit on the same platform."
+  ],
+  "training_seed": 20260420
+}
